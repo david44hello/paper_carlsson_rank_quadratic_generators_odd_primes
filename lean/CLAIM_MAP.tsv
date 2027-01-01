@@ -1,0 +1,260 @@
+paper_claim	paper_lines	lean_declaration	scope_class	scope_notes	comparator
+Theorem 3.1	206-215	RankCriteria.NilThreshold.cut	PROVED	Over an infinite field of characteristic zero or greater than b, a pairwise commuting subspace of nilpotent operators on a finite-dimensional space has a cut of codimension at most floor(dim T / (b+1)) killing every product of length 2b+2.	yes
+Theorem 3.2 (part)	321-332	RankCriteria.Asymptotic.threshold	PROVED	For natural numbers p and m with p at least one million and m at most p to the power 5/3 divided by 100, the numerical condition on q = ceil(m/p) holds. The transfer argument is separate.	yes
+Theorem 3.2 (part)	321-332	RankCriteria.Asymptotic.middle	PROVED	If layer sizes sum to at most p times positive q and the numerical test holds, a thin intermediate layer exists with the required margins.	yes
+Theorem 3.2 (part)	321-332	RankCriteria.CyclicModule.basis	PROVED GIVEN the operator algebra, spectral decomposition, output data and surviving term restrictions	For the stated module over an infinite field of characteristic P+1, the operator, component, output and numerical hypotheses yield cuts annihilating the indicated products under the initial and shifted output maps. In one adapted basis every assignment to nonempty sets of slots satisfying the degree and inside restrictions has at least as many slots as variables.	yes
+Theorem 3.2 (remainder)	321-332	-	not formalized	See page 7 of the paper. No coverage claimed for this remainder.	no
+Lemma 3.3	340-358	RankCriteria.DividedModel.construct	PROVED	For a finite-dimensional module over a commutative algebra with the given ideal generators and a nilpotent x generating the ideal image on W, a quotient with the indicated kernel bound admits commuting divided operators and generation from the distinguished input. At a ≥ d+1 the recovery identity holds for words of length at most a.	yes
+Lemma 3.4 (part)	412-424	RankCriteria.CyclicModule.increments	PROVED GIVEN the operator algebra, spectral decomposition, input space and output data	For the given finite-dimensional module over an infinite field with the stated decomposition, input and output data, one sequence of increments with bounded partial sums controls independent selections active at 2^i of width at most 2^j for j+3 ≤ i.	yes
+Lemma 3.4 (remainder)	412-424	-	not formalized	See page 8 of the paper. No coverage claimed for this remainder.	no
+Theorem 3.5	686-693	-	not formalized	See page 11 of the paper. No coverage claimed for this result.	no
+Theorem 4.1	844-858	-	not formalized	See page 13 of the paper. No coverage claimed for this result.	no
+Lemma 4.2	860-864	-	not formalized	See page 13 of the paper. No coverage claimed for this result.	no
+Theorem 4.3	980-994	-	not formalized	See page 14 of the paper. No coverage claimed for this result.	no
+Proposition 4.4	1096-1103	-	not formalized	See page 15 of the paper. No coverage claimed for this result.	no
+Theorem 4.5	1230-1244	-	not formalized	See page 17 of the paper. No coverage claimed for this result.	no
+Proposition 4.6 (part)	1340-1343	RankCriteria.PowerProjection.projection	PROVED	For every prime and degree bound at most p minus one, a basis of polynomial functions has the indicated translation matrices. The cochain equations have rows invariant under the stated character-weighted scaling. On cyclically invariant inputs the initial row induces multiplication of functions.	yes
+Proposition 4.6 (remainder)	1340-1343	-	not formalized	See page 18 of the paper. No coverage claimed for this remainder.	no
+Theorem 4.7 (part)	1473-1477	RankCriteria.PowerCup.preserve	PROVED GIVEN free chain and tensor data, a graded cyclic diagonal, finite homology and the cup formula	For an odd prime p and the stated free chain, cyclic diagonal and cohomology data, the pth power of a class with a homogeneous even representative of filtration at most s has filtration at most s for s at most p minus one. This holds over every field extending the prime field.	yes
+Theorem 4.7 (remainder)	1473-1477	-	not formalized	See page 19 of the paper. No coverage claimed for this remainder.	no
+Theorem 4.8 (part)	1577-1590	RankCriteria.CupApplications.dimension	PROVED GIVEN cochain, diagonal, cup, letter and transfer data	For an odd prime and signed monomials with the specified generators in a finite-dimensional algebra, the logarithmic filtration bound, a divisor-closed basis and the dimension bound for nonzero transfer follow from the stated cochain data. This treats the first family of letters.	yes
+Theorem 4.8 (remainder)	1577-1590	-	not formalized	See page 20 of the paper. No coverage claimed for this remainder.	no
+Corollary 4.9 (part)	1632-1651	RankCriteria.CupApplications.equality	PROVED GIVEN cochain, diagonal, cup, letter and transfer data	For an odd prime, the first family of letters with the stated cochain data and a nonzero transfer, equality in the dimension bound forces the indicated exponents, multiplication table and filtration. At dimension equality, if every even witness equals P = p−1, the detected word consists of h odd letters and the specified algebra endomorphisms act trivially.	yes
+Corollary 4.9 (remainder)	1632-1651	-	not formalized	See page 21 of the paper. No coverage claimed for this remainder.	no
+Theorem 5.1 (part)	1695-1698	RankCriteria.ReducedPowers.preserve	PROVED GIVEN free chain and tensor data, finite homology, a graded cyclic diagonal, instability and the reduced power formula	For an odd prime p and the stated free chain model, graded cyclic diagonal, degree projections, finite homology, reduced-power formula and instability, every reduced power preserves the representative filtration up to p minus one.	yes
+Theorem 5.1 (remainder)	1695-1698	-	not formalized	See page 21 of the paper. No coverage claimed for this remainder.	no
+Theorem 5.2 (part)	1777-1787	RankCriteria.DegreeOne.beta_filtered	PROVED	For an odd prime and positive group rank, consecutive matrices over the integral group ring with zero composite give the stated Bockstein filtration bound for a represented cocycle of weight at most s, where s is between zero and h(p−1).	yes
+Theorem 5.2 (part)	1777-1787	RankCriteria.DegreeOne.sharp_beta_and_projective_coefficients	PROVED	For an odd prime and positive group rank, explicit integral matrices attain the weight bound at every admissible s, including for coefficient lists of entrywise weight at most s with the specified last lift and differential. This is the algebraic sharpness statement.	yes
+Theorem 5.2 (remainder)	1777-1787	-	not formalized	See page 22 of the paper. No coverage claimed for this remainder.	no
+Corollary 5.3	1867-1873	-	not formalized	See page 23 of the paper. No coverage claimed for this result.	no
+Theorem 5.4	1915-1923	-	not formalized	See page 24 of the paper. No coverage claimed for this result.	no
+Corollary 5.5	1965-1973	-	not formalized	See page 24 of the paper. No coverage claimed for this result.	no
+Theorem 5.6	2001-2011	-	not formalized	See page 25 of the paper. No coverage claimed for this result.	no
+Lemma 6.1	2095-2106	-	not formalized	See page 26 of the paper. No coverage claimed for this result.	no
+Theorem 6.2	2230-2235	-	not formalized	See page 27 of the paper. No coverage claimed for this result.	no
+Theorem 6.3	2302-2310	-	not formalized	See page 28 of the paper. No coverage claimed for this result.	no
+Theorem 6.4	2390-2402	-	not formalized	See page 29 of the paper. No coverage claimed for this result.	no
+Lemma 6.5	2505-2515	-	not formalized	See page 30 of the paper. No coverage claimed for this result.	no
+Theorem 6.6	2584-2597	-	not formalized	See page 31 of the paper. No coverage claimed for this result.	no
+Lemma 6.7	2668-2681	-	not formalized	See page 32 of the paper. No coverage claimed for this result.	no
+Theorem 6.8	2724-2736	-	not formalized	See page 32 of the paper. No coverage claimed for this result.	no
+Theorem 7.1	2817-2828	-	not formalized	See page 33 of the paper. No coverage claimed for this result.	no
+Theorem 7.2	3001-3010	-	not formalized	See page 35 of the paper. No coverage claimed for this result.	no
+Theorem 7.3	3084-3089	-	not formalized	See page 36 of the paper. No coverage claimed for this result.	no
+Theorem 7.4	3205-3208	-	not formalized	See page 37 of the paper. No coverage claimed for this result.	no
+Lemma 7.5	3267-3277	-	not formalized	See page 38 of the paper. No coverage claimed for this result.	no
+Theorem 7.6	3300-3310	-	not formalized	See page 38 of the paper. No coverage claimed for this result.	no
+Theorem 7.7	3373-3384	-	not formalized	See page 39 of the paper. No coverage claimed for this result.	no
+Proposition 7.8	3494-3508	-	not formalized	See page 40 of the paper. No coverage claimed for this result.	no
+Theorem 8.1	3691-3712	-	not formalized	See page 42 of the paper. No coverage claimed for this result.	no
+Theorem 8.2	3809-3821	-	not formalized	See page 44 of the paper. No coverage claimed for this result.	no
+Lemma 8.3	3926-3935	-	not formalized	See page 45 of the paper. No coverage claimed for this result.	no
+Theorem 8.4	4029-4043	-	not formalized	See page 46 of the paper. No coverage claimed for this result.	no
+Theorem 8.5	4129-4148	-	not formalized	See page 47 of the paper. No coverage claimed for this result.	no
+Theorem 8.6	4226-4245	RankCriteria.QuotientModel.identify	PROVED	For the given shortening with the divided product identities and q at least dim(V/JV) + 1, the projection identifies the observable quotient with the intrinsic quotient by the annihilator of the ideal power, compatibly with division.	yes
+Theorem 8.6	4226-4245	RankCriteria.DivisionLaw.division_law	PROVED	Over a commutative algebra and a finite-dimensional module, for nilpotent generators of the ideal image with the indicated quotient dimension bound, division on the intrinsic quotient is unique, commutes and satisfies the change of generator formulas.	yes
+Corollary 8.7	4300-4306	RankCriteria.WordChange.filtrations	PROVED	In the finite-dimensional intrinsic quotient setting with nilpotent generators and the stated quotient dimension bound, division families and a unit exist with the indicated transformation formulas on both word spaces at every length.	yes
+Proposition 8.8	4316-4323	-	not formalized	See page 49 of the paper. No coverage claimed for this result.	no
+Theorem 8.9	4377-4394	-	not formalized	See page 49 of the paper. No coverage claimed for this result.	no
+Lemma 9.1	4477-4481	-	not formalized	See page 50 of the paper. No coverage claimed for this result.	no
+Lemma 9.2	4526-4537	-	not formalized	See page 51 of the paper. No coverage claimed for this result.	no
+Theorem 9.3	4616-4624	-	not formalized	See page 52 of the paper. No coverage claimed for this result.	no
+Lemma 9.4	4734-4743	-	not formalized	See page 53 of the paper. No coverage claimed for this result.	no
+Theorem 9.5	4771-4774	-	not formalized	See page 54 of the paper. No coverage claimed for this result.	no
+Theorem 9.6	4817-4821	-	not formalized	See page 54 of the paper. No coverage claimed for this result.	no
+Theorem 9.7	4971-4980	-	not formalized	See page 56 of the paper. No coverage claimed for this result.	no
+Theorem 9.8	5116-5119	-	not formalized	See page 57 of the paper. No coverage claimed for this result.	no
+Theorem 9.9	5220-5231	-	not formalized	See page 58 of the paper. No coverage claimed for this result.	no
+Corollary 9.10	5323-5337	-	not formalized	See page 59 of the paper. No coverage claimed for this result.	no
+Theorem 9.11	5374-5392	-	not formalized	See page 60 of the paper. No coverage claimed for this result.	no
+Corollary 9.12	5519-5525	-	not formalized	See page 61 of the paper. No coverage claimed for this result.	no
+Proposition 9.13	5610-5627	-	not formalized	See page 62 of the paper. No coverage claimed for this result.	no
+Proposition 9.14	5655-5670	-	not formalized	See page 63 of the paper. No coverage claimed for this result.	no
+Theorem 10.1	5742-5752	-	not formalized	See page 64 of the paper. No coverage claimed for this result.	no
+Corollary 10.2	5913-5920	-	not formalized	See page 66 of the paper. No coverage claimed for this result.	no
+Theorem 10.3	5949-5958	-	not formalized	See page 66 of the paper. No coverage claimed for this result.	no
+Lemma 10.4	6152-6162	-	not formalized	See page 68 of the paper. No coverage claimed for this result.	no
+Theorem 10.5	6212-6232	-	not formalized	See page 69 of the paper. No coverage claimed for this result.	no
+Lemma 10.6	6298-6308	-	not formalized	See page 70 of the paper. No coverage claimed for this result.	no
+Lemma 10.7	6437-6447	-	not formalized	See page 71 of the paper. No coverage claimed for this result.	no
+Lemma 10.8	6465-6469	-	not formalized	See page 72 of the paper. No coverage claimed for this result.	no
+Theorem 10.9	6512-6521	-	not formalized	See page 72 of the paper. No coverage claimed for this result.	no
+Lemma 10.10	6565-6584	-	not formalized	See page 73 of the paper. No coverage claimed for this result.	no
+Proposition 10.11	6643-6652	-	not formalized	See page 73 of the paper. No coverage claimed for this result.	no
+Corollary 10.12	6716-6728	-	not formalized	See page 74 of the paper. No coverage claimed for this result.	no
+Theorem 11.1	6763-6768	-	not formalized	See page 75 of the paper. No coverage claimed for this result.	no
+Lemma 11.2	6941-6948	-	not formalized	See page 76 of the paper. No coverage claimed for this result.	no
+Corollary 11.3	6998-7003	-	not formalized	See page 77 of the paper. No coverage claimed for this result.	no
+Lemma 11.4	7034-7041	-	not formalized	See page 77 of the paper. No coverage claimed for this result.	no
+Lemma 11.5	7146-7157	-	not formalized	See page 79 of the paper. No coverage claimed for this result.	no
+Lemma 11.6	7260-7268	-	not formalized	See page 80 of the paper. No coverage claimed for this result.	no
+Lemma 11.7	7297-7304	-	not formalized	See page 80 of the paper. No coverage claimed for this result.	no
+Lemma 11.8	7372-7382	-	not formalized	See page 81 of the paper. No coverage claimed for this result.	no
+Theorem 11.9	7412-7419	-	not formalized	See page 81 of the paper. No coverage claimed for this result.	no
+Theorem 11.10	7492-7496	-	not formalized	See page 82 of the paper. No coverage claimed for this result.	no
+Theorem 12.1	7576-7595	-	not formalized	See page 83 of the paper. No coverage claimed for this result.	no
+Theorem 12.2	7748-7755	-	not formalized	See page 85 of the paper. No coverage claimed for this result.	no
+Theorem 12.3	7869-7871	-	not formalized	See page 86 of the paper. No coverage claimed for this result.	no
+Lemma 12.4	8032-8039	-	not formalized	See page 88 of the paper. No coverage claimed for this result.	no
+Corollary 12.5	8152-8155	-	not formalized	See page 89 of the paper. No coverage claimed for this result.	no
+Theorem 12.6	8166-8173	-	not formalized	See page 89 of the paper. No coverage claimed for this result.	no
+Lemma 13.1 (part)	8185-8195	RankCriteria.WeightRange.bound	PROVED	For a finite alphabet with nonnegative integer weights, square-zero letter action on monomials up to nonzero scalars, bidegree projections and the stated dimension, initial weight and gap bounds, the occupied weights at the specified length are at most 21L+10. For L = 0 this gives ten.	yes
+Lemma 13.1 (remainder)	8185-8195	-	not formalized	See page 89 of the paper. No coverage claimed for this remainder.	no
+Lemma 13.2	8311-8315	-	not formalized	See page 91 of the paper. No coverage claimed for this result.	no
+Theorem 13.3	8339-8348	-	not formalized	See page 91 of the paper. No coverage claimed for this result.	no
+Corollary 13.4	8463-8472	-	not formalized	See page 92 of the paper. No coverage claimed for this result.	no
+Theorem 14.1	8489-8492	-	not formalized	See page 92 of the paper. No coverage claimed for this result.	no
+Lemma 14.2	8663-8669	-	not formalized	See page 94 of the paper. No coverage claimed for this result.	no
+Theorem 14.3	8690-8714	-	not formalized	See page 95 of the paper. No coverage claimed for this result.	no
+Theorem 14.4	8827-8839	-	not formalized	See page 96 of the paper. No coverage claimed for this result.	no
+Lemma 15.1	9063-9071	-	not formalized	See page 99 of the paper. No coverage claimed for this result.	no
+Theorem 15.2	9175-9181	-	not formalized	See page 100 of the paper. No coverage claimed for this result.	no
+Theorem 15.3	9239-9256	-	not formalized	See page 100 of the paper. No coverage claimed for this result.	no
+Lemma 16.1	9357-9365	RankCriteria.SingleBlock.dichotomy	PROVED	For commuting operators on a finite-dimensional space with the second nilpotent, either its kernel has dimension at most twice the rank of the first or a single Jordan block splits off with the first operator zero.	yes
+Theorem 16.2	9409-9426	-	not formalized	See page 102 of the paper. No coverage claimed for this result.	no
+Lemma 16.3	9493-9499	RankCriteria.Indecomposable.square	PROVED	In odd finite dimension over any field, a commuting indecomposable pair with all quadratic products zero forces any two nilpotents commuting with both members to have zero product.	yes
+Corollary 16.4	9541-9553	-	not formalized	See page 104 of the paper. No coverage claimed for this result.	no
+Theorem 16.5	9591-9600	-	not formalized	See page 104 of the paper. No coverage claimed for this result.	no
+Corollary 16.6	9656-9659	-	not formalized	See page 105 of the paper. No coverage claimed for this result.	no
+Corollary 16.7	9672-9679	-	not formalized	See page 105 of the paper. No coverage claimed for this result.	no
+Lemma 16.8	9728-9740	-	not formalized	See page 105 of the paper. No coverage claimed for this result.	no
+Corollary 16.9	9811-9819	-	not formalized	See page 106 of the paper. No coverage claimed for this result.	no
+Theorem 16.10	9863-9872	-	not formalized	See page 107 of the paper. No coverage claimed for this result.	no
+Corollary 16.11	9993-9998	-	not formalized	See page 108 of the paper. No coverage claimed for this result.	no
+Theorem 16.12	10020-10036	-	not formalized	See page 108 of the paper. No coverage claimed for this result.	no
+Corollary 16.13	10099-10110	-	not formalized	See page 109 of the paper. No coverage claimed for this result.	no
+Theorem 16.14	10143-10152	-	not formalized	See page 109 of the paper. No coverage claimed for this result.	no
+Theorem 16.15	10300-10309	-	not formalized	See page 111 of the paper. No coverage claimed for this result.	no
+Lemma 17.1	10408-10414	-	not formalized	See page 112 of the paper. No coverage claimed for this result.	no
+Lemma 17.2	10488-10504	-	not formalized	See page 113 of the paper. No coverage claimed for this result.	no
+Theorem 17.3	10579-10592	-	not formalized	See page 114 of the paper. No coverage claimed for this result.	no
+Theorem 17.4	10629-10635	-	not formalized	See page 114 of the paper. No coverage claimed for this result.	no
+Lemma 17.5	10797-10801	-	not formalized	See page 116 of the paper. No coverage claimed for this result.	no
+Theorem 17.6	10850-10856	-	not formalized	See page 116 of the paper. No coverage claimed for this result.	no
+Corollary 17.7	10992-11021	-	not formalized	See page 118 of the paper. No coverage claimed for this result.	no
+Lemma 18.1 (part)	11042-11071	RankCriteria.Kernel.dimension	PROVED	On a finite-dimensional space over an algebraically closed field of prime characteristic, a zero product in both orders and a difference of commutators equal to the identity imply divisibility of dimension, a rank sum bound and a multiplicity bound for the full spectral operator.	yes
+Lemma 18.1 (remainder)	11042-11071	-	not formalized	See page 118 of the paper. No coverage claimed for this remainder.	no
+Lemma 18.2 (part)	11126-11131	RankCriteria.JointBounds.multiplicities	PROVED	On a finite-dimensional space over an algebraically closed field of prime characteristic, the zero products in both orders and the normalized commutator equation bound the combined multiplicity on the image and quotient by the dimension divided by the characteristic.	yes
+Lemma 18.2 (remainder)	11126-11131	-	not formalized	See page 119 of the paper. No coverage claimed for this remainder.	no
+Corollary 18.3	11166-11171	RankCriteria.Kernel.kills_image	PROVED	On a finite-dimensional space over an algebraically closed field of prime characteristic, for a commuting nilpotent action with scalar mixed equations and a normalized zero-product pair, words in the contraction kernel of length at least dim T divided by p annihilate the image of the first operator.	yes
+Theorem 18.4	11205-11207	-	not formalized	See page 120 of the paper. No coverage claimed for this result.	no
+Theorem 18.5	11320-11333	RankCriteria.SharpPair.inclusion	PROVED	For spaces S and A of bilinear forms on a finite-dimensional space, every pair annihilated by all forms in S is annihilated by all forms in A if and only if Au is contained in Su for every vector u.	yes
+Theorem 18.5	11320-11333	RankCriteria.SharpDimension.support	PROVED	For alternating forms on a finite-dimensional space, the codimension of the common radical equals the dimension of the span of the evaluation spaces.	yes
+Theorem 18.5	11320-11333	RankCriteria.SharpSupport.bound	PROVED	Over an infinite field of characteristic different from two, for symmetric and nonzero alternating families on a finite-dimensional space satisfying the pair condition, the largest symmetric evaluation rank b is at least two, the support has dimension at most floor((b+1)²/4), and a subspace of codimension b−1 is isotropic for every form of the alternating family.	yes
+Theorem 18.5	11320-11333	RankCriteria.SharpAttain.sharp	PROVED	For every integer b at least two and every field of characteristic different from two, there are symmetric and nonzero alternating families satisfying the pair condition with largest symmetric evaluation rank b and support dimension floor((b+1)²/4).	yes
+Theorem 18.6	11478-11483	RankCriteria.Vanishing.products	PROVED	For commuting nilpotents on a finite-dimensional space over an algebraically closed field of characteristic p with the scalar mixed equations, the kernel of a nonzero contraction at an annihilating direction gives the product bound. Two independent contractions at annihilating directions and q = dim T / p less than p give vanishing of the (q+1)st power.	yes
+Theorem 18.7	11531-11537	-	not formalized	See page 123 of the paper. No coverage claimed for this result.	no
+Theorem 18.8	11615-11634	-	not formalized	See page 124 of the paper. No coverage claimed for this result.	no
+Lemma 18.9 (part)	11722-11729	RankCriteria.Connecting.section_mixed	PROVED GIVEN the cochain, primitive and product data at a top summand	From the given cochain actions, products and degree-zero primitives, the mixed coboundary equations on the top summand hold. When each generator difference has zero (p−1)st power, the logarithmic section satisfies the scalar mixed equations.	yes
+Lemma 18.9 (remainder)	11722-11729	-	not formalized	See page 125 of the paper. No coverage claimed for this remainder.	no
+Theorem 18.10	11787-11802	-	not formalized	See page 126 of the paper. No coverage claimed for this result.	no
+Theorem 18.11	11817-11830	-	not formalized	See page 126 of the paper. No coverage claimed for this result.	no
+Corollary 18.12	11857-11869	-	not formalized	See page 126 of the paper. No coverage claimed for this result.	no
+Lemma 19.1	11909-11912	-	not formalized	See page 127 of the paper. No coverage claimed for this result.	no
+Lemma 19.2	11930-11939	-	not formalized	See page 127 of the paper. No coverage claimed for this result.	no
+Theorem 19.3	11990-12003	-	not formalized	See page 128 of the paper. No coverage claimed for this result.	no
+Corollary 19.4	12089-12096	-	not formalized	See page 129 of the paper. No coverage claimed for this result.	no
+Theorem 19.5	12122-12131	-	not formalized	See page 129 of the paper. No coverage claimed for this result.	no
+Theorem 19.6	12219-12226	-	not formalized	See page 130 of the paper. No coverage claimed for this result.	no
+Theorem 19.7 (part)	12349-12365	RankCriteria.ConnectingMinors.minors	PROVED GIVEN the cochain data, logarithmic action and exceptional complement	Fix a finite-dimensional summand over an algebraically closed field of characteristic p. Given the cochain inputs and complement, commuting generators with (g_i−1)^(p−1) = 0 and a logarithmic direction with nonzero square and zero (p−1)st power, the induced maps satisfy the triple relations. The stated minors span homogeneous polynomials and nonzero members have maximal rank if the maximum is below p. An invertible member gives p^(a−1) ≤ m² and gives p dividing m if a ≥ 2, for a the complement dimension and m the quotient dimension.	yes
+Theorem 19.7 (remainder)	12349-12365	-	not formalized	See page 131 of the paper. No coverage claimed for this remainder.	no
+Lemma 19.8	12427-12437	RankCriteria.OperatorDivisibility.operator_divisibility	PROVED	Over an algebraically closed field of prime characteristic, n operator pairs with the indicated Kronecker commutators and the left annihilation identities force divisibility of the space dimension by p to the power n.	yes
+Corollary 19.9 (part)	12484-12487	RankCriteria.Connecting.divisibility	PROVED GIVEN the cochain, primitive and product data for the connecting forms	Fix a finite-dimensional summand over an algebraically closed field of characteristic p. Given the cochain and product data for each form, commuting generators whose differences from the identity have zero (p−1)st powers and the stated square and complement conditions, an invertible induced member yields the indicated divisibility.	yes
+Corollary 19.9 (remainder)	12484-12487	-	not formalized	See page 133 of the paper. No coverage claimed for this remainder.	no
+Theorem 19.10 (part)	12508-12510	RankCriteria.ConnectingRank.bound	PROVED GIVEN the cochain data, logarithmic action and exceptional complement	Fix a finite-dimensional summand over an algebraically closed field of characteristic p. Given the cochain data and complement, commuting generators with (g_i−1)^(p−1) = 0 and a logarithmic direction with nonzero square and zero (p−1)st power, the exceptional dimension is at most floor(N/p) + 1 for summand dimension N.	yes
+Theorem 19.10 (remainder)	12508-12510	-	not formalized	See page 133 of the paper. No coverage claimed for this remainder.	no
+Theorem 19.11	12574-12581	-	not formalized	See page 133 of the paper. No coverage claimed for this result.	no
+Corollary 19.12	12660-12681	-	not formalized	See page 134 of the paper. No coverage claimed for this result.	no
+Lemma 20.1	12713-12729	RankCriteria.Relations.relation_main	PROVED	For commuting operators with scalar mixed equations, every quadratic relation implements the specified commutator and preserves the component space.	yes
+Lemma 20.1	12713-12729	RankCriteria.Relations.symmetric_lift	PROVED	For a commuting linear family, an implemented generator map induces a homogeneous derivation on its polynomial presentation preserving the full ideal of relations.	yes
+Lemma 20.1	12713-12729	RankCriteria.Relations.graded_action	PROVED	For an implemented generator map, the commutator obeys the product rule and induces linear actions on powers of the nonunital algebra generated by X and their successive quotients.	yes
+Corollary 20.2	12745-12754	RankCriteria.Relations.relation_dual	PROVED	For commuting operators with scalar mixed equations, a vanishing product implies the symmetric product identity for every scalar component.	yes
+Theorem 20.3	12788-12790	-	not formalized	See page 136 of the paper. No coverage claimed for this result.	no
+Theorem 20.4	12865-12868	RankCriteria.Strict.strict	PROVED	Over an infinite field of characteristic different from two and three, for a commuting action with alternating scalar mixed equations, strict growth at a maximal symmetric evaluation identifies its annihilator with the common product annihilator.	yes
+Lemma 20.5	12894-12902	RankCriteria.FullSpectrum.fullSpectrum	PROVED	In prime characteristic, the zero products in both orders and the specified mixed commutator identity imply invariance of algebraic multiplicity under translation by the prime field.	yes
+Proposition 20.6	12942-12948	-	not formalized	See page 137 of the paper. No coverage claimed for this result.	no
+Theorem 20.7	12990-13001	-	not formalized	See page 138 of the paper. No coverage claimed for this result.	no
+Theorem 20.8	13060-13067	RankCriteria.Iteration.pairs	PROVED	Over an algebraically closed field of prime characteristic, commuting operators with scalar mixed equations and n normalized orthogonal pairs with zero products give divisibility by p to the power n. A further detected pair in the common orthogonal complement gives one more factor.	yes
+Corollary 20.9	13083-13088	RankCriteria.Radical.radical_divisibility	PROVED	Over an algebraically closed field of prime characteristic, commuting operators with alternating scalar mixed equations and a nonzero square give divisibility by p to the dimension of the contraction image of the common annihilator. Rank greater than twice this dimension gives another factor.	yes
+Theorem 20.10	13115-13123	-	not formalized	See page 139 of the paper. No coverage claimed for this result.	no
+Lemma 20.11	13224-13235	-	not formalized	See page 140 of the paper. No coverage claimed for this result.	no
+Theorem 20.12	13276-13290	-	not formalized	See page 140 of the paper. No coverage claimed for this result.	no
+Theorem 20.13	13338-13349	-	not formalized	See page 141 of the paper. No coverage claimed for this result.	no
+Corollary 20.14	13375-13401	-	not formalized	See page 141 of the paper. No coverage claimed for this result.	no
+Lemma 21.1	13472-13483	-	not formalized	See page 142 of the paper. No coverage claimed for this result.	no
+Theorem 21.2	13578-13590	-	not formalized	See page 143 of the paper. No coverage claimed for this result.	no
+Lemma 21.3	13698-13702	RankCriteria.FourRank.inequality	PROVED	For a four-tensor on finite-dimensional spaces over an infinite field, the rank for one grouping into pairs is at most the product of the other two ranks.	yes
+Proposition 21.4	13770-13778	-	not formalized	See page 145 of the paper. No coverage claimed for this result.	no
+Lemma 21.5	13852-13858	-	not formalized	See page 146 of the paper. No coverage claimed for this result.	no
+Theorem 21.6	13888-13901	-	not formalized	See page 146 of the paper. No coverage claimed for this result.	no
+Theorem 21.7	13975-13985	RankCriteria.LayerBounds.estimate	PROVED	For a faithful finite-dimensional module over a finite-dimensional commutative algebra over an infinite field, with I^r nonzero and I^(r+1) zero, the interval products bound each power dimension. Summing yields the rounded estimate with remainder and both top-layer inequalities.	yes
+Corollary 21.8	14006-14019	RankCriteria.PolySegment.estimate	PROVED	In the faithful finite-dimensional module setting over an infinite field, if all degree-r monomials on the indicated generators are independent and I^(r+1) vanishes, each product of two layer dimensions has the stated binomial lower bound. This gives the square bound on total dimension.	yes
+Lemma 21.9	14060-14070	-	not formalized	See page 148 of the paper. No coverage claimed for this result.	no
+Lemma 21.10	14097-14105	-	not formalized	See page 148 of the paper. No coverage claimed for this result.	no
+Lemma 21.11	14150-14164	-	not formalized	See page 149 of the paper. No coverage claimed for this result.	no
+Theorem 21.12	14213-14221	-	not formalized	See page 149 of the paper. No coverage claimed for this result.	no
+Lemma 21.13	14269-14271	-	not formalized	See page 150 of the paper. No coverage claimed for this result.	no
+Theorem 21.14	14291-14295	-	not formalized	See page 150 of the paper. No coverage claimed for this result.	no
+Corollary 21.15	14361-14370	-	not formalized	See page 151 of the paper. No coverage claimed for this result.	no
+Lemma 22.1	14384-14395	RankCriteria.Joint.joint_finrank_le	PROVED	On a finite-dimensional space, joint evaluation at a vector and a covector on any commuting operator subspace has rank at most the space dimension.	yes
+Lemma 22.1	14384-14395	RankCriteria.Joint.joint_finrank_generic_lower	PROVED	Over an infinite field and for a nonzero commuting operator subspace on a finite-dimensional space, joint evaluation satisfies the stated lower bounds on a nonempty principal open set of vector and covector pairs.	yes
+Theorem 22.2	14429-14445	RankCriteria.StringTheorem.bounds	PROVED	For the given commuting action with p not dividing the maximal block length, suppose every common direct summand of every detected pair has dimension divisible by p. The kernel of joint evaluation lies in the common radical at each admissible pair. The improved support bound applies to nonzero subspaces of the image of X whose preimage is contained in the common radical.	yes
+Theorem 22.3 (part)	14511-14521	RankCriteria.TopAction.bound	PROVED GIVEN the support lower bound and mixed equations on detected pairs	For the given commuting action on a nonzero finite-dimensional space over an infinite field of characteristic p with j ≥ 1, support dimension at least jp and the stated mixed equations with invertible residue, p divides the dimension. Under the indicated power vanishing, both lower bounds hold, with the square-root term for any subspace of the image of the radical.	yes
+Theorem 22.3 (remainder)	14511-14521	-	not formalized	See page 152 of the paper. No coverage claimed for this remainder.	no
+Lemma 22.4	14611-14617	-	not formalized	See page 153 of the paper. No coverage claimed for this result.	no
+Lemma 22.5	14640-14648	-	not formalized	See page 154 of the paper. No coverage claimed for this result.	no
+Theorem 22.6	14690-14698	-	not formalized	See page 154 of the paper. No coverage claimed for this result.	no
+Lemma 22.7	14744-14751	-	not formalized	See page 155 of the paper. No coverage claimed for this result.	no
+Lemma 22.8	14822-14828	-	not formalized	See page 155 of the paper. No coverage claimed for this result.	no
+Lemma 22.9	14863-14878	-	not formalized	See page 156 of the paper. No coverage claimed for this result.	no
+Lemma 22.10	14948-14954	-	not formalized	See page 157 of the paper. No coverage claimed for this result.	no
+Lemma 22.11	15023-15025	-	not formalized	See page 157 of the paper. No coverage claimed for this result.	no
+Theorem 22.12	15052-15060	-	not formalized	See page 158 of the paper. No coverage claimed for this result.	no
+Corollary 22.13	15147-15158	-	not formalized	See page 158 of the paper. No coverage claimed for this result.	no
+Corollary 22.14	15172-15194	-	not formalized	See page 159 of the paper. No coverage claimed for this result.	no
+Theorem 23.1	15250-15256	-	not formalized	See page 159 of the paper. No coverage claimed for this result.	no
+Corollary 23.2	15304-15308	-	not formalized	See page 160 of the paper. No coverage claimed for this result.	no
+Theorem 23.3	15321-15328	-	not formalized	See page 160 of the paper. No coverage claimed for this result.	no
+Lemma 23.4	15366-15373	-	not formalized	See page 161 of the paper. No coverage claimed for this result.	no
+Theorem 23.5	15411-15416	-	not formalized	See page 161 of the paper. No coverage claimed for this result.	no
+Corollary 23.6	15441-15456	-	not formalized	See page 161 of the paper. No coverage claimed for this result.	no
+Lemma 23.7	15514-15525	-	not formalized	See page 162 of the paper. No coverage claimed for this result.	no
+Lemma 23.8	15583-15589	-	not formalized	See page 163 of the paper. No coverage claimed for this result.	no
+Theorem 23.9	15650-15660	-	not formalized	See page 164 of the paper. No coverage claimed for this result.	no
+Lemma 24.1	15753-15758	-	not formalized	See page 165 of the paper. No coverage claimed for this result.	no
+Theorem 24.2	15804-15806	-	not formalized	See page 165 of the paper. No coverage claimed for this result.	no
+Theorem 24.3	15856-15862	-	not formalized	See page 166 of the paper. No coverage claimed for this result.	no
+Lemma 24.4	15958-15963	-	not formalized	See page 167 of the paper. No coverage claimed for this result.	no
+Lemma 24.5	16003-16009	-	not formalized	See page 167 of the paper. No coverage claimed for this result.	no
+Theorem 24.6	16054-16061	-	not formalized	See page 168 of the paper. No coverage claimed for this result.	no
+Theorem 24.7	16160-16171	-	not formalized	See page 169 of the paper. No coverage claimed for this result.	no
+Lemma 24.8	16399-16405	-	not formalized	See page 171 of the paper. No coverage claimed for this result.	no
+Lemma 24.9	16456-16464	-	not formalized	See page 172 of the paper. No coverage claimed for this result.	no
+Lemma 24.10	16497-16505	-	not formalized	See page 172 of the paper. No coverage claimed for this result.	no
+Theorem 24.11	16538-16547	-	not formalized	See page 173 of the paper. No coverage claimed for this result.	no
+Theorem 24.12	16757-16763	-	not formalized	See page 175 of the paper. No coverage claimed for this result.	no
+Corollary 24.13	16901-16919	-	not formalized	See page 177 of the paper. No coverage claimed for this result.	no
+Theorem 25.1	16983-16996	-	not formalized	See page 178 of the paper. No coverage claimed for this result.	no
+Lemma 25.2	17109-17116	-	not formalized	See page 179 of the paper. No coverage claimed for this result.	no
+Lemma 25.3	17275-17278	-	not formalized	See page 181 of the paper. No coverage claimed for this result.	no
+Theorem 25.4	17369-17381	-	not formalized	See page 182 of the paper. No coverage claimed for this result.	no
+Lemma 25.5	17460-17467	-	not formalized	See page 183 of the paper. No coverage claimed for this result.	no
+Theorem 25.6	17502-17508	-	not formalized	See page 183 of the paper. No coverage claimed for this result.	no
+Theorem 25.7	17592-17603	-	not formalized	See page 184 of the paper. No coverage claimed for this result.	no
+Lemma 25.8	17638-17646	-	not formalized	See page 185 of the paper. No coverage claimed for this result.	no
+Theorem 25.9	17744-17750	-	not formalized	See page 186 of the paper. No coverage claimed for this result.	no
+Theorem 26.1 (part)	17850-17856	RankCriteria.Flag.select	PROVED	For a bilinear map with finite-dimensional first space and target, the successive kernel cuts and image enlargements form a finite flag with exact dimension balance and terminal containment.	yes
+Theorem 26.1 (remainder)	17850-17856	-	not formalized	See page 187 of the paper. No coverage claimed for this remainder.	no
+Theorem 26.2 (part)	17982-17994	RankCriteria.FlagBlocks.terminal	PROVED GIVEN the adapted flag and cocycle equation, equivariant product, transfer, degree and lowering data	Given the ordered flag, cocycle, transfer and lowering data, the count for a prefix containing all full slots holds with the triangular bound and with the square of the outside dimension. This gives the square-root estimate and the two endpoint inequalities for the stated prefix. Here P+1 is an odd prime, j ≥ 1 and r ≤ dim Y. The square-root conclusion uses c > 0 and u+j ≤ cP, and the endpoint conclusion uses u = min(a,s).	yes
+Theorem 26.2 (remainder)	17982-17994	-	not formalized	See page 188 of the paper. No coverage claimed for this remainder.	no
+Theorem 26.3 (part)	18075-18083	RankCriteria.FlagImages.estimate	PROVED GIVEN the cocycle equation on the adapted flag	For an adapted flag with the alternating cocycle equation at every shift, the sum of the images obtained by removing a first exterior index satisfies the triangular bound.	yes
+Theorem 26.3 (part)	18075-18083	RankCriteria.FlagImages.estimate_one	PROVED GIVEN the cocycle equation on the adapted flag	For an adapted flag with the alternating cocycle equation, the degree-one output dimension satisfies the triangular bound and the improved bound with max(r−1,0) additional coordinates.	yes
+Theorem 26.3 (part)	18075-18083	RankCriteria.FlagBlocks.terminal_one	PROVED GIVEN the adapted flag and cocycle equation, equivariant product, transfer, degree and degree-one lowering data	With the analogous degree-one data, the same transfer argument gives the improved block count and the corresponding endpoint estimates. Here P+1 is an odd prime, j ≥ 1 and r ≤ dim Y. The square-root conclusion uses c > 0 and u+j ≤ cP, and the endpoint conclusion uses u = min(a,s).	yes
+Theorem 26.3 (remainder)	18075-18083	-	not formalized	See page 189 of the paper. No coverage claimed for this remainder.	no
+Theorem 26.4 (part)	18140-18150	RankCriteria.BlockArithmetic.endpoints	PROVED	For natural numbers with P ≥ 1, r ≤ t and b ≤ t², the active-prefix block inequality implies the polynomial inequality in the two endpoint dimensions.	yes
+Theorem 26.4 (remainder)	18140-18150	-	not formalized	See page 190 of the paper. No coverage claimed for this remainder.	no
+Lemma 26.5	18182-18185	-	not formalized	See page 191 of the paper. No coverage claimed for this result.	no
+Theorem 26.6	18219-18226	-	not formalized	See page 191 of the paper. No coverage claimed for this result.	no
+Theorem 26.7	18269-18277	-	not formalized	See page 191 of the paper. No coverage claimed for this result.	no
+Theorem 26.8	18370-18382	-	not formalized	See page 193 of the paper. No coverage claimed for this result.	no
+Theorem 26.9	18493-18508	-	not formalized	See page 194 of the paper. No coverage claimed for this result.	no
